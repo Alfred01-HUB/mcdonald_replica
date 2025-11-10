@@ -1,0 +1,92 @@
+header {
+  width: 100%;
+  background-color: white;
+  box-shadow: 0 2px 5px rgba(135, 134, 134, 0.447);
+  display:flex;
+  gap: 30px;  
+}
+
+nav {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 10px 20px;
+  gap: 20px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  padding: 10px 0;
+}
+
+.logo img {
+  width: 100px;
+  height: auto;
+}
+
+.up {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 8px 0;
+}
+
+.right{
+  display: flex;
+  gap: 20px; 
+  list-style: none;
+  text-decoration: none;
+}
+.right li{
+  list-style: none;
+  color: #333333;
+}
+
+.left {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+}
+
+.left li {
+  list-style: none;
+}
+
+.left a {
+  text-decoration: none;
+  color: #333333;
+  font-size: 14px;
+  transition: color 0.3s;
+}
+
+
+.right button {
+  background-color: #ff9500;
+  color: #fff;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+
+.down {
+  display: flex;
+  gap: 25px;
+  padding: 10px 0;
+  list-style: none;
+}
+
+.down li {
+  list-style: none;
+}
+
+.down a {
+  text-decoration: none;
+  color: #333;
+  font-size: 15px;
+  font-weight: 500;
+  transition: color 0.3s;
+}
+
